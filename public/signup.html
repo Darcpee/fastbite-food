@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - FastBite</title>
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="signup-container">
+    <h2>Create Account</h2>
+
+    <!-- Corrected Form -->
+    <form id="signupFormElement">
+
+        <label for="Username">Username:</label>
+        <input type="text" id="Username" placeholder="Enter your Username"  required>
+
+        <label for="Email">Email:</label>
+        <input type="email" id="Email"placeholder="Enter your email" required >
+
+        <label for="Password">Password:</label>
+
+        <div class="password-wrapper">
+            <input type="password" id="Password" placeholder="Enter your password" required>
+            <i class="fa-solid fa-eye-slash" id="togglePassword"></i>
+        </div>
+
+        <label for="Phone">Phone:</label>
+        <input type="text" id="Phone" placeholder="Enter your phone" required>
+
+        <label for="role">Role:</label>
+        <select id="role" required>
+            <option value="Customer">customer</option>
+            <option value="Admin">admin</option>
+        </select>
+
+        <button class="submit-btn">Submit</button>
+    </form>
+     <div class="form-clarification">
+        <p>Already have an account? <a href="login.html">Login</a></p>
+    </div>
+
+    <p id="success-message" style="display: none;">✅ You have successfully registered!</p>
+</div>
+
+<!-- Password Eye Toggle Script -->
+<script>
+const toggle = document.getElementById("togglePassword");
+const password = document.getElementById("Password");
+
+toggle.addEventListener("click", () => {
+    const type = password.type === "password" ? "text" : "password";
+    password.type = type;
+
+    toggle.classList.toggle("fa-eye");
+    toggle.classList.toggle("fa-eye-slash");
+});
+</script>
+
+<!-- Link to script.js (signup handler) -->
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - FastBite</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - FastBite</title>
+    <link rel="stylesheet" href="../assets/style.css">
+    
+</head>
+
+<body>
+
+<div class="signup-container">
+    <h2>Create Account</h2>
+
+    <form id="signup-formElement">
+       <label for="Username">Username:</label>
+       <input type="text" name="Username"  id="Username" placeholder="Enter your Username" required>
+
+       <label for="Email">Email:</label>
+       <input type="email" name="Email" id="Email" placeholder="Enter a valid email" required>
+
+     <label for="Password">Password:</label>
+
+<div class="password-wrapper">
+    <input type="password" name="password" id="password" placeholder="Enter password" required>
+    <i class="fa-solid fa-eye-slash" id="togglePassword"></i>
+</div>
+
+
+       <label>Phone:</label>
+       <input type="text" name="Phone" id="Phone" placeholder="Enter phone number" required>
+
+        <label>Role:</label>
+   <select name="role" id="role" required>
+    <option value="Customer">Customer</option>
+       <option value="Admin">Admin</option>
+       
+   </select>
+
+       <button class="submit-btn">Submit</button>
+    </form>
+
+    <div class="form-clarification">
+        <p>Already have an account? <a href="login.html">Login</a></p>
+    </div>
+
+    <p id="success-message" style="display: none;">✅ You have successfully registered!</p>
+</div>
+
+<script>
+  const form = document.getElementById("signup-form");
+  const success = document.getElementById("success-message");
+
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    success.style.display = "block";
+    form.reset();
+  });
+</script>
+<script>
+const toggle = document.getElementById("togglePassword");
+const password = document.getElementById("password");
+
+toggle.addEventListener("click", () => {
+    const type = password.getAttribute("type") === "password" ? "text" : "password";
+    password.setAttribute("type", type);
+
+    // Toggle icon classes
+    toggle.classList.toggle("fa-eye");
+    toggle.classList.toggle("fa-eye-slash");
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>
+
+
+</body>
+</html> -->

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> document</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar">
+  <div class="logo">
+    <span>FB</span> FastBite
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="menu.html" class="active">Menu</a></li>
+    <li><a href="orders.html">Orders</a></li>
+  </ul>
+
+  <div class="cart-icon">
+    <i class="fas fa-shopping-cart"></i>
+    <span class="cart-count" id="cartCount">0</span>
+  </div>
+</nav>
+
+<!-- ===================== MENU HEADER ===================== -->
+<section class="menu-header">
+  <h1>Our Menu</h1>
+  <p>Choose from our delicious meals 🍔🍕🥤</p>
+</section>
+
+<!-- ===================== CATEGORY FILTER ===================== -->
+<section class="menu-categories">
+  <button class="category-btn active">All</button>
+  <button class="category-btn">foods</button>
+  <button class="category-btn">Snacks</button>
+  <button class="category-btn">Drinks</button>
+</section>
+
+<!-- ===================== MENU GRID ===================== -->
+<section class="menu-container" id="menuContainer">
+
+  <!-- Food Card -->
+  <div class="menu-card">
+   <img width="" src="image.jpeg" alt="burger">
+    <div class="menu-info">
+      <h3>Chicken Shawarma</h3>
+      <p>Grilled chicken with creamy sauce</p>
+      <div class="menu-footer">
+        <span class="price">₦2,500</span>
+        <button class="add-btn">
+          <i class="fas fa-plus"></i> Add
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Duplicate cards dynamically later -->
+
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <p>&copy; 2025 FastBite. All rights reserved.</p>
+</footer>
+
+<script src="/assets/js/menu.js" defer></script>
+</body>
+</html>
+

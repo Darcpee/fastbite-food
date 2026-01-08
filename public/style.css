@@ -1,0 +1,526 @@
+/* =========================================
+   RESET & GLOBAL STYLES
+========================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ff6b35;
+  padding: 18px 40px;
+  color: black;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: 0.3s ease;
+  margin: 1px;
+  border-radius: 10px;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: 800;
+  font-size: 24px;
+  letter-spacing: 0.5px;
+}
+
+.logo span {
+  background: #fff;
+  color: #ff6b35;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-right: 8px;
+  font-weight: 900;
+}
+
+/* Desktop Navigation */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 70px;
+}
+
+.nav-links li a {
+  color: #fff;
+  font-weight: 500;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ffe8df;
+}
+
+/* Cart */
+.cart-icon {
+  position: relative;
+  font-size: 22px;
+  margin-right: 25px;
+  cursor: pointer;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: #e63946;
+  color: #fff;
+  font-size: 8px;
+  padding: 2px 6px;
+  border-radius: 40%;
+}
+ .cart-icon:hover {
+  color: #ffe8df;
+}
+
+
+/* Signup Button */
+.signup-btn {
+  background: #fff;
+  color: #ff6b35;
+  padding: 8px 18px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: #ffe8df;
+}
+
+/* Mobile Menu Icon */
+.menu-btn {
+  font-size: 30px;
+  display: none;
+  cursor: pointer;
+  color: #fff;
+}
+
+/* =========================================
+   MOBILE SIDEBAR MENU
+========================================= */
+.side-bar {
+  position: fixed;
+  top: 0;
+  right: -260px;
+  width: 250px;
+  height: 100vh;
+  background: #ff6b35;
+  z-index: 2000;
+  padding-top: 70px;
+  list-style: none;
+  transition: 0.35s ease;
+  box-shadow: -4px 0 10px rgba(0,0,0,0.25);
+}
+
+.side-bar.active {
+  right: 0;
+}
+
+.side-bar li {
+  padding: 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.side-bar li a {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 26px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.sidebar-btn {
+  background: #fff;
+  color: #ff6b35 !important;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+.hero {
+  height: 85vh;
+  background: url('../assets/images/hero.jpg') center/cover no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+
+.hero-content {
+  position: relative;
+  max-width: 600px;
+  text-align: center;
+  color: #fff;
+  animation: fadeIn 1.2s ease;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  
+}
+
+.btn {
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn.primary {
+  background: #e63946;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background: #b92d39;
+}
+
+.btn.secondary {
+  background: #fff;
+  border: 2px solid #e63946;
+  color: #e63946;
+}
+
+.btn.secondary:hover {
+  background: #e63946;
+  color: #fff;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  0% {opacity: 0; transform: translateY(25px);}
+  100% {opacity: 1; transform: translateY(0);}
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+footer {
+  background: #111;
+  color: #fff;
+  padding: 3rem 6%;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-section h1,
+.footer-section h2,
+.footer-section h3 {
+  color: #ff6b35;
+  margin-bottom: 1rem;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: #fff;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #e63946;
+}
+
+.footer-logo {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* =========================================
+   SIGNUP & LOGIN FORMS
+========================================= */
+.signup-container,
+.login-container {
+  width: 350px;
+  margin: 120px auto;
+  padding: 40px;
+  background: #fff;
+  border-radius: 15px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0px 4px 18px rgba(0,0,0,0.1);
+  
+}
+
+.signup-container h2,
+.login-container h2 {
+  color: #ff6b35;
+  margin-bottom: 20px;
+}
+
+.signup-container input,
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  outline: none;
+  font-size: 16px;
+}
+.password-wrapper {
+    position: relative;
+    width: 250px; /* same width as your other inputs */
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding: 10px;
+    padding-right: 40px; /* space for the eye icon */
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.password-wrapper i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    color: #333;
+}
+
+
+button,
+.submit-btn {
+  background: #ff6b35;
+  color: #fff;
+  border: none;
+  padding: 12px 18px;
+  width: 120px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  margin-left: 70px;
+}
+
+button:hover,
+.submit-btn:hover {
+  background: #e63946;
+}
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+
+.form-clarification {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.form-clarification a {
+  color: #ff6b35;
+  font-weight: bold;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+@media(max-width: 900px) {
+  .nav-links,
+  .cart-icon,
+  .nav-actions {
+    display: none;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media(max-width: 500px) {
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+  .signup-container,
+  .login-container {
+    width: 90%;
+  }
+}
+
+
+
+/* ================= MENU PAGE ================= */
+
+.menu-header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.menu-header h1 {
+  font-size: 2.5rem;
+  color: #ff4d00;
+}
+
+.menu-header p {
+  color: #555;
+}
+
+/* Categories */
+.menu-categories {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.category-btn {
+  padding: 10px 20px;
+  border: none;
+  background: #eee;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.category-btn.active,
+.category-btn:hover {
+  background: #ff4d00;
+  color: white;
+}
+
+/* Menu Grid */
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 0 30px 60px;
+}
+
+/* Food Card */
+.menu-card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.menu-info {
+  padding: 15px;
+}
+
+.menu-info h3 {
+  margin-bottom: 5px;
+}
+
+.menu-info p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Price + Button */
+.menu-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: #ff4d00;
+}
+
+.add-btn {
+  background: #ff4d00;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #e64500;
+}

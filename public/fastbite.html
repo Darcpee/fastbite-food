@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FastBite</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+   <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar">
+    
+    <!-- LOGO -->
+    <div class="logo">
+      <span>FB</span> FastBite
+    </div>
+
+    <!-- DESKTOP MENU -->
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About FB</a></li>
+      <li><a href="#">Restaurants</a></li>
+      <li><a href="#">Menu</a></li>
+      <li><a href="#">Contact</a></li>
+      <li><a href="#">Order</a></li>
+    </ul>
+
+    <!-- CART -->
+    <div class="cart-icon">
+      <i class="fas fa-shopping-cart"></i>
+      <span class="cart-count">12</span>
+    </div>
+
+    <!-- SIGNUP -->
+    <div class="nav-actions">
+      <a href="signup.html" class="signup-btn">Sign Up</a>
+    </div>
+
+    <!-- MOBILE MENU BUTTON -->
+    <div class="menu-btn" onclick="openMenu()">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- MOBILE SIDEBAR MENU -->
+  <ul class="side-bar" id="side-bar">
+    <li class="close-btn" onclick="closeMenu()">
+      <i class="fas fa-times"></i>
+    </li>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About FB</a></li>
+    <li><a href="#">Restaurants</a></li>
+    <li><a href="#">Menu</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Order</a></li>
+    <li><a href="signup.html" class="sidebar-btn">Sign Up</a></li>
+  </ul>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Delicious Meals, Delivered Fast</h1>
+      <p>Order from your favorite restaurants and get it delivered hot and fresh in minutes.</p>
+
+      <div class="hero-buttons">
+        <button class="btn primary">Order Now</button>
+        <button class="btn secondary">View Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-container">
+
+      <div class="footer-section brand">
+        <h2 class="footer-logo">FastBite</h2>
+        <p>&copy; 2025 FastBite. All rights reserved.</p>
+      </div>
+
+      <div class="footer-section">
+        <h1>Let's Do It Together</h1>
+        <ul>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">FastBite Business</a></li>
+          <li><a href="#">FastBite for Partners</a></li>
+          <li><a href="#">Couriers</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h2>Links of Interest</h2>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Restaurants</a></li>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <ul class="social-links">
+          <li><a href="#"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+          <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+          <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+          <li><a href="#"><i class="fab fa-tiktok"></i> TikTok</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    function openMenu() {
+      document.getElementById("side-bar").classList.add("active");
+    }
+
+    function closeMenu() {
+      document.getElementById("side-bar").classList.remove("active");
+    }
+  </script>
+
+  
+</body>
+</html>

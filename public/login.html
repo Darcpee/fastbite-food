@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+<div class="login-container">
+    <h2>Login</h2>
+
+    <form id="loginFormElement">
+      <label for="loginEmail">Email:</label>
+      <input type="text" name="Email" id="loginEmail" placeholder="Enter email" required autocomplete="email">
+
+      <label for="loginPassword">Password:</label>
+
+<div class="password-wrapper">
+    <input type="password" name="Password" id="loginPassword" placeholder="Enter password" required autocomplete="current-password">
+    <i class="fa-solid fa-eye-slash" id="togglePassword"></i>
+</div>
+
+      <button class="submit-btn">Submit</button>
+    </form>
+    <p id="success-message" style="display: none;">✅ You have successfully logged in!</p>
+</div>
+
+<script>
+const toggle = document.getElementById("togglePassword");
+const password = document.getElementById("loginPassword");
+
+toggle.addEventListener("click", () => {
+    const type = password.getAttribute("type") === "password" ? "text" : "password";
+    password.setAttribute("type", type);
+
+    toggle.classList.toggle("fa-eye");
+    toggle.classList.toggle("fa-eye-slash");
+});
+</script>
+<script>
+    console.log("SCRIPT LOADED!"); // Confirm script is loaded
+
+// Get the login form
+
+console.log("SCRIPT LOADED!");
+
+// Wait until the DOM is fully loaded
+document.addEventListener("DOMContentLoaded", () => {
+    const form = document.getElementById("loginFormElement");
+
+    // Handle login form submission
+    if (form) {
+        form.addEventListener("submit", async (e) => {
+            e.preventDefault(); // Prevent page reload
+            console.log("FORM SUBMITTED");
+
+            const Email = document.getElementById("loginEmail").value;
+            const Password = document.getElementById("loginPassword").value;
+
+            console.log("Email:", Email, "Password:", Password);
+
+            try {
+                const res = await fetch("http://localhost:6500/login", {
+                    method: "POST", // Matches backend
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ Email, Password })
+                });
+
+                const data = await res.json();
+                console.log("Response from server:", data);
+
+                if (res.ok) {
+                    alert(`Welcome back, ${data.user?.Email || "user"}!`);
+                } else {
+                    alert(data.message || "Login failed");
+                }
+
+            } catch (err) {
+                console.error("Error logging in:", err);
+                alert("Login failed: " + err.message);
+            }
+        });
+    } else {
+        console.error("Login form not found! Check your form ID.");
+    }
+});
+
+
+
+ 
+
+
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+    
